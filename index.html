@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión Academia de Baile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                <h2>MiDanza</h2>
+            </div>
+            <div class="menu">
+                <a href="#" class="active"><i class="fas fa-users"></i> Alumnos</a>
+                <a href="#" id="btn-manage-classes"><i class="fas fa-layer-group"></i> Clases</a>
+                <a href="#" id="btn-unpaid-reminders"><i class="fas fa-envelope-open-text"></i> Impago</a>
+            </div>
+            <div class="user-info-sidebar" id="userInfo" style="display: none;">
+                <div class="user-dropdown" id="userDropdown">
+                    <a href="#" id="btn-backup"><i class="fas fa-database"></i> Backup de Datos</a>
+                    <a href="#" id="btn-logout-sidebar"><i class="fas fa-sign-out-alt"></i> Desconectarse</a>
+                </div>
+                <div class="user-info-divider"></div>
+                <div class="user-info-content" id="userToggle">
+                    <i class="fas fa-user-circle"></i>
+                    <div class="user-text">
+                        <span class="user-label">Conectado como</span>
+                        <span id="userNameDisplay" class="user-name-text">Unknown</span>
+                    </div>
+                    <i class="fas fa-chevron-up toggle-icon"></i>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1>Alumnos</h1>
+                <button id="btn-add-student" class="btn-primary"><i class="fas fa-plus"></i> Nuevo Alumno</button>
+            </header>
+
+            <div class="filters">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="search-input" placeholder="Buscar por nombre...">
+                </div>
+                <div class="class-filter">
+                    <select id="filter-class">
+                        <option value="">Todas las Clases</option>
+                        <!-- Options dynamically loaded -->
+                    </select>
+                </div>
+                <div class="payment-filter">
+                    <select id="filter-payment">
+                        <option value="">Todos los Pagos</option>
+                        <option value="1">Pagados</option>
+                        <option value="0">No pagados</option>
+                    </select>
+                </div>
+                <div class="permission-filter">
+                    <select id="filter-permission">
+                        <option value="">Todos (Permiso Redes)</option>
+                        <option value="1">Con Permiso</option>
+                        <option value="0">Sin Permiso</option>
+                    </select>
+                </div>
+                <button id="btn-clear-filters" class="btn-secondary" title="Limpiar Filtros">
+                    <i class="fas fa-broom"></i>
+                </button>
+            </div>
+
+            <div class="students-grid" id="students-grid">
+                <!-- Student cards will be loaded here -->
+            </div>
+
+            <nav id="pagination-container" class="pagination">
+                <!-- Pagination buttons will be loaded here -->
+            </nav>
+        </main>
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    </div>
+
+    <!-- Modal: Add/Edit Student -->
+    <div id="student-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title">Nuevo Alumno</h2>
+            <form id="student-form" enctype="multipart/form-data">
+                <div class="form-group">
+                    <input type="hidden" name="id" id="student-id">
+                    <label>Nombre</label>
+                    <input type="text" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label>Apellidos</label>
+                    <input type="text" name="apellidos" required>
+                </div>
+                <div class="form-group">
+                    <label>DNI Alumno</label>
+                    <input type="text" name="dni">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Teléfono</label>
+                    <input type="text" name="telefono" required>
+                </div>
+                <div class="form-group">
+                    <label>Fecha de Nacimiento</label>
+                    <input type="date" name="fecha_nacimiento" required>
+                </div>
+                <div class="form-group">
+                    <label>Clase</label>
+                    <select name="clase_id" id="student-class-select">
+                        <option value="">Seleccionar Clase</option>
+                        <!-- Options loaded dynamically -->
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Foto de Perfil</label>
+                    <input type="file" name="foto" accept="image/*">
+                </div>
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" name="publicar_redes" id="student-publicar-redes">
+                        Permiso para publicar en redes sociales
+                    </label>
+                </div>
+
+
+                <!-- Parent Information -->
+                <div class="divider"></div>
+                <h3>Datos Madre</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Nombre Madre</label>
+                        <input type="text" name="nombre_madre">
+                    </div>
+                    <div class="form-group">
+                        <label>Apellidos Madre</label>
+                        <input type="text" name="apellidos_madre">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>DNI Madre</label>
+                        <input type="text" name="dni_madre">
+                    </div>
+                    <div class="form-group">
+                        <label>Teléfono Madre</label>
+                        <input type="text" name="telefono_madre">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email Madre</label>
+                        <input type="email" name="email_madre">
+                    </div>
+                    <div class="form-group">
+                        <label>F. Nac. Madre</label>
+                        <input type="date" name="fecha_nacimiento_madre">
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+                <h3>Datos Padre</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Nombre Padre</label>
+                        <input type="text" name="nombre_padre">
+                    </div>
+                    <div class="form-group">
+                        <label>Apellidos Padre</label>
+                        <input type="text" name="apellidos_padre">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>DNI Padre</label>
+                        <input type="text" name="dni_padre">
+                    </div>
+                    <div class="form-group">
+                        <label>Teléfono Padre</label>
+                        <input type="text" name="telefono_padre">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email Padre</label>
+                        <input type="email" name="email_padre">
+                    </div>
+                    <div class="form-group">
+                        <label>F. Nac. Padre</label>
+                        <input type="date" name="fecha_nacimiento_padre">
+                    </div>
+                </div>
+
+                <!-- Payments Management Section (Moved here) -->
+                <div class="divider"></div>
+                <div class="payments-section" id="edit-payments-section" style="display: none;">
+                    <div class="payments-header">
+                        <h3>Control de Pagos</h3>
+                        <select id="payment-year" class="year-select">
+                            <!-- Javascript will populate years -->
+                        </select>
+                    </div>
+                    <div id="payment-months" class="payment-months-grid">
+                        <!-- Months generated by JS -->
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary">Guardar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal: Manage Classes -->
+    <div id="class-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-class-modal">&times;</span>
+            <h2>Gestión de Clases</h2>
+            <form id="class-form">
+                <div class="form-group">
+                    <label>Nombre de la Clase</label>
+                    <div class="flex-row">
+                        <input type="text" name="nombre" required>
+                        <button type="submit" class="btn-primary">Añadir</button>
+                    </div>
+                </div>
+            </form>
+            <div class="class-list-container">
+                <h3>Clases Existentes</h3>
+                <ul id="class-list">
+                    <!-- List loaded dynamically -->
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Student Profile -->
+    <div id="profile-modal" class="modal">
+        <div class="modal-content profile-content">
+            <span class="close-profile-modal">&times;</span>
+            <div class="profile-header">
+                <img src="" alt="Profile" id="profile-photo" class="profile-photo-large">
+                <h2 id="profile-name">Nombre Alumno</h2>
+                <span id="profile-class" class="student-class">Clase</span>
+            </div>
+            <div class="profile-details">
+                <p><strong><i class="fas fa-id-card"></i> DNI:</strong> <span id="profile-dni"></span></p>
+                <p><strong><i class="fas fa-envelope"></i> Email:</strong> <span id="profile-email"></span></p>
+                <p><strong><i class="fas fa-phone"></i> Teléfono:</strong> <span id="profile-phone"></span></p>
+                <p><strong><i class="fas fa-birthday-cake"></i> Fecha Nac.:</strong> <span id="profile-dob"></span></p>
+                <div id="profile-permission" class="permission-badge">
+                    <!-- JS will populate this -->
+                </div>
+            </div>
+            <!-- Payment Summary for Profile -->
+            <div id="profile-payment-summary" class="payment-summary-card">
+                <h3>Estado Pago (Mes Actual)</h3>
+                <div id="current-month-status" class="status-badge">
+                    Cargando...
+                </div>
+            </div>
+
+            <div class="profile-actions">
+                <button id="btn-edit-student" class="btn-secondary"><i class="fas fa-edit"></i> Editar</button>
+                <button id="btn-delete-student" class="btn-danger"><i class="fas fa-trash"></i> Eliminar</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Progress Modal -->
+    <div id="progress-modal" class="modal">
+        <div class="modal-content" style="text-align: center;">
+            <h2>Enviando Recordatorios</h2>
+            <div class="spinner"
+                style="margin: 20px auto; width: 40px; height: 40px; border: 4px solid #f3f3f3; border-top: 4px solid #3498db; border-radius: 50%; animation: spin 1s linear infinite;">
+            </div>
+            <p id="progress-message">Preparando envío...</p>
+            <p id="progress-details" style="font-size: 0.9em; color: #666; margin-top: 10px;">Iniciando...</p>
+        </div>
+    </div>
+    <style>
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+
+    <!-- Custom Confirmation Modal -->
+    <div id="confirm-modal" class="modal confirm-modal">
+        <div class="modal-content confirm-modal-content">
+            <div id="confirm-icon" class="confirm-icon">
+                <i class="fas fa-question-circle"></i>
+            </div>
+            <h2 id="confirm-title">Confirmación</h2>
+            <p id="confirm-message">¿Estás seguro de que deseas realizar esta acción?</p>
+            <div id="confirm-prompt-container" class="form-group" style="display: none;">
+                <input type="text" id="confirm-prompt-input" class="confirm-prompt-input">
+            </div>
+            <div class="confirm-actions">
+                <button id="btn-confirm-cancel" class="btn-secondary">Cancelar</button>
+                <button id="btn-confirm-ok" class="btn-primary">Aceptar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

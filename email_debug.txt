@@ -1,0 +1,70 @@
+2025-12-18 19:38:33 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com - FALLO: La función mail() devolvió false. Revisa configuración de sendmail.
+2025-12-18 19:41:42 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-18 19:47:04 - Intento de envío a: andrea.sma6@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-18 19:53:16 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-18 20:38:41 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-18 20:38:44 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-18 20:38:45 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-18 20:38:47 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-18 20:38:49 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-18 20:38:50 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-18 20:38:52 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-18 20:38:54 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-18 20:38:56 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-18 20:38:57 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-18 20:41:26 - Intento de envío a: L3xitrontv@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 10:04:26 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:04:28 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:04:30 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:13:16 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:13:17 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:13:19 - Recordatorio de Pago enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:17:42 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:17:44 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:17:45 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:18:29 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 10:20:34 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 10:20:51 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:20:52 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:20:54 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:20:55 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:51:45 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 10:52:49 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:52:51 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:52:52 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:52:54 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 10:52:55 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 11:02:58 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 11:08:28 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 11:22:03 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 12:12:51 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:12:52 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:12:54 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:15:38 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:15:39 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:15:41 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:16:40 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 12:16:42 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 12:21:55 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com (Dirigido a: Carlos Blanco Hidalgo) - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 12:21:57 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com (Dirigido a: eee Blanco Hidalgo) - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 12:21:59 - Intento de envío a: carlos.blanco.hidalgo1998@gmail.com (Dirigido a: pepepe Blanco Hidalgo) - EXITO: PHP aceptó el correo para entrega.
+2025-12-19 12:22:30 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com (Dirigido a: Carlos Blanco Hidalgo) - EXITO
+2025-12-19 12:22:31 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com (Dirigido a: eee Blanco Hidalgo) - EXITO
+2025-12-19 12:22:33 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com (Dirigido a: pepepe Blanco Hidalgo) - EXITO
+2025-12-19 12:22:34 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com (Dirigido a: Carlos Blanco Hidalgo) - EXITO
+2025-12-19 12:22:36 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com (Dirigido a: esther Blanco Hidalgo) - EXITO
+2025-12-19 12:22:37 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com (Dirigido a: pepito Blanco Hidalgo) - EXITO
+2025-12-19 12:38:12 - Welcome Email a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:38:13 - Welcome Email a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:38:15 - Welcome Email a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:42:00 - Welcome Email a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:42:01 - Welcome Email a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:42:04 - Welcome Email a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:42:24 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:42:26 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:42:27 - Recordatorio SINGLE enviado a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:49:30 - Welcome Email a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:49:31 - Welcome Email a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:51:03 - Welcome Email a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:51:04 - Welcome Email a: carlos.blanco.hidalgo1998@gmail.com - EXITO
+2025-12-19 12:51:06 - Welcome Email a: carlos.blanco.hidalgo1998@gmail.com - EXITO
